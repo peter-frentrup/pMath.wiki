@@ -19,6 +19,7 @@ Open menu hierarchy (via right-click or F12 on search result item):
 ## Menu Slider for Magnification
 
 Windows:
+
 ![](images/menu-slider.gif)
 
 Gtk 3 (on WSL):
