@@ -5,6 +5,7 @@ This is a collection of random screenshots and screencasts of pMath.
 * [Mac-style search box in the Help menu](#mac-style-search-box-in-the-help-menu)
 * [Menu Slider for Magnification](#menu-slider-for-magnification)
 * [Drag & Drop](#drag--drop)
+* [Dark / Light theme support](#dark--light-theme-support)
 
 ## Mac-style search box in the Help menu
 
@@ -36,7 +37,7 @@ Drop descriptions on Windows:
 
 ![](images/dynamic-drop-descriptions.gif)
 
-## Ligth / Dark theme support
+## Dark / Light theme support
 
 The window automatically adapts to light / dark document background setting (win32 and gtk3):
 
